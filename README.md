@@ -2,29 +2,7 @@ Full-Stack Project (Items Management)
 
 This is a full-stack application with a React frontend and Node.js/Express backend, designed to manage items with features like search, pagination, statistics, and performance improvements.
 
-🗂 Project Structure
-backend/
-├─ index.js              # Main backend server
-├─ routes/
-│  ├─ items.js           # Items API routes (async I/O, pagination, search)
-│  └─ stats.js           # Stats API route (CPU-heavy, caching recommended)
-├─ data/
-│  └─ items.json         # Items data storage
-├─ middleware/
-│  └─ errorHandler.js    # Error handling (notFound, cookies, etc.)
-├─ tests/
-│  └─ items.test.js      # Jest tests for items routes
-├─ .env                  # Environment variables (PORT)
-frontend/
-├─ src/
-│  ├─ pages/
-│  │  ├─ Items.js        # Items component with pagination, search, and loading states
-│  │  └─ Items.css       # Styles for Items component
-│  ├─ state/
-│  │  └─ DataContext.js  # React context for items state
-│  └─ App.js
-├─ package.json
-└─ ...
+
 
 🔧 Backend (Node.js / Express)
 1. Async I/O for Items
